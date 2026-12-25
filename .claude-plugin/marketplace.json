@@ -1,0 +1,19 @@
+{
+  "name": "derek-math-skills",
+  "description": "Skills for textbook-style mathematical proofs",
+  "owner": {
+    "name": "Derek-Y-JQ"
+  },
+  "plugins": [
+    {
+      "name": "concise-math-proofs",
+      "source": "./concise-math-proofs",
+      "description": "Textbook-style mathematical proofs in Chinese or English (rules written in Chinese)"
+    },
+    {
+      "name": "concise-math-proofs-en",
+      "source": "./concise-math-proofs-en",
+      "description": "Textbook-style mathematical proofs in English (rules written in English)"
+    }
+  ]
+}

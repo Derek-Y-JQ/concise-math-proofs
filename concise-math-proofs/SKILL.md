@@ -1,6 +1,10 @@
 ---
 name: "concise-math-proofs"
 description: "Write, refactor, or polish mathematical proofs in textbook style, in Chinese or English. Use when the user asks for a proof, a proof-based solution, or cleanup of an AI-sounding proof. Not for intuition-only explanations or numerical computation."
+license: MIT
+metadata:
+  author: Derek-Y-JQ
+  version: "1.0.0"
 ---
 
 # Concise Math Proofs（教材风格的数学证明）

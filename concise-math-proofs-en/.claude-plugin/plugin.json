@@ -1,0 +1,13 @@
+{
+  "name": "concise-math-proofs-en",
+  "version": "1.0.0",
+  "description": "Textbook-style mathematical proofs in English (rules written in English)",
+  "author": {
+    "name": "Derek-Y-JQ"
+  },
+  "repository": "https://github.com/Derek-Y-JQ/concise-math-proofs",
+  "license": "MIT",
+  "skills": [
+    "./"
+  ]
+}

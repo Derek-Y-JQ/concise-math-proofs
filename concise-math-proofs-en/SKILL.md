@@ -1,6 +1,10 @@
 ---
 name: concise-math-proofs-en
 description: Write, refactor, or polish mathematical proofs in English in textbook style. Use when the user asks for a proof, a proof-based solution, or cleanup of an AI-sounding proof. Not for intuition-only explanations or numerical computation.
+license: MIT
+metadata:
+  author: Derek-Y-JQ
+  version: "1.0.0"
 ---
 
 # Concise Math Proofs (Textbook Style)
