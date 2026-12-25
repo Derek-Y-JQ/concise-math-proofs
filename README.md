@@ -48,7 +48,7 @@ npx skills add Derek-Y-JQ/concise-math-proofs --skill concise-math-proofs -g
 
 已安装的版本号写在 `SKILL.md` 开头的 `metadata.version`，与本页的当前版本对照即可。想收到新版通知，在仓库页面点 Watch > Custom > Releases。
 
-- `npx skills` 安装：运行 `npx skills update`
+- `npx skills` 安装：用 `npx skills check` 检查新版，用 `npx skills update` 更新
 - 手动安装或上传 ZIP：下载新版，替换旧版
 - Claude Code 插件：运行 `/plugin marketplace update derek-math-skills`；也可以在 `/plugin` 的 Marketplaces 中为它开启自动更新
 
@@ -91,7 +91,7 @@ For other tools that support `SKILL.md`, check their documentation for the skill
 
 Your installed version is `metadata.version` at the top of `SKILL.md`; compare it with the current version on this page. To be notified of new versions, choose Watch > Custom > Releases on the repository page.
 
-- Installed with `npx skills`: run `npx skills update`
+- Installed with `npx skills`: run `npx skills check` to look for a new version and `npx skills update` to install it
 - Installed by hand or from a ZIP: download the new version and replace the old one
 - Claude Code plugin: run `/plugin marketplace update derek-math-skills`, or turn on auto-update for it under Marketplaces in `/plugin`
 
