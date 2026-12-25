@@ -4,14 +4,14 @@ description: Write, refactor, or polish mathematical proofs in English in textbo
 license: MIT
 metadata:
   author: Derek-Y-JQ
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Concise Math Proofs (Textbook Style)
 
 Write and refactor proofs with the clarity and economy of classic textbooks (Rudin, Halmos, Axler, Tao).
 
-**Force of the rules.** Rule 0, Rule 3, and "verify the hypotheses" in Rule 5 are hard requirements. Everything else is a default preference and may be set aside when it hurts readability. The user's explicit requests override default preferences.
+**Force of the rules.** Rule 0, Rule 3, and "verify the hypotheses" and "sufficient grounds" in Rule 5 are hard requirements. Everything else is a default preference and may be set aside when it hurts readability. The user's explicit requests override default preferences.
 
 ## 0. Correctness first (hard)
 
@@ -21,6 +21,7 @@ Correctness > completeness > readability > brevity. Resolve conflicts between ru
 - If the original proof has a gap or an error, point it out before revising. Never polish over it.
 - If the statement itself is false or lacks a hypothesis, say so, and where possible give a counterexample or the missing hypothesis.
 - If a step cannot be proved, say so. Never cover it with "clearly".
+- Check a newly written proof before presenting it: confirm sentence by sentence that the stated grounds suffice, that theorem hypotheses are verified, and that every cited number has a target.
 
 ## 1. Economical notation
 
@@ -83,10 +84,15 @@ The target is repetition and pile-up, not individual words. "We have" and "gives
 - **Compress:** routine algebra, basic calculus, trivial matrix multiplication.
 - **Spell out:** non-trivial estimates, degenerate and borderline cases, interchange of limits with integrals or sums, compactness, measurability, and null sets.
 - **Verify the hypotheses (hard).** When citing a key theorem, say why its hypotheses hold. For dominated convergence, for example, name the dominating function and say why it is integrable.
+- **Sufficient grounds (hard).** In "since ..., we have ...", the stated conditions must be enough to imply the conclusion. If it also depends on an earlier identity or structural property, cite that too.
 
 ❌ Four lines on integrating $\int_0^1 xe^{-nx}\,dx$ by parts, followed by "clearly $\int_0^\infty f(x)e^{-nx}\,dx\to 0$".
 
 ✅ "Let $f\in L^1(0,\infty)$. Since $|f(x)e^{-nx}|\le|f(x)|$ and $f(x)e^{-nx}\to 0$ almost everywhere, the dominated convergence theorem gives $\int_0^\infty f(x)e^{-nx}\,dx\to 0$."
+
+❌ "Since $Z$ is continuous, adapted, and locally bounded, it is a local martingale." (Counterexample: $Z_t=t$.)
+
+✅ "Let $X$ be a continuous local martingale. Since $iZ$ is predictable and locally bounded, the identity $Z_t=1+\int_0^t iZ_r\,dX_r$ shows that $Z$ is a local martingale."
 
 ## 6. Motivate constructions
 

@@ -4,7 +4,7 @@
 
 An agent skill for writing and refactoring mathematical proofs in textbook style. [English instructions below](#english).
 
-当前版本 / Current version: **1.0.0** · [更新记录 / Changelog](CHANGELOG.md) · [下载 / Downloads](https://github.com/Derek-Y-JQ/concise-math-proofs/releases)
+当前版本 / Current version: **1.1.0** · [更新记录 / Changelog](CHANGELOG.md) · [下载 / Downloads](https://github.com/Derek-Y-JQ/concise-math-proofs/releases)
 
 | 文件夹 / Folder | 规则语言 / Rules in | 适用的证明 / For proofs in |
 |---|---|---|
